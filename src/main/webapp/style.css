@@ -1,0 +1,108 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a5f, #2563eb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    .container {
+        width: 90%;
+        max-width: 600px;
+        background: rgb(255, 255, 255, 0.12);
+        padding: 40px;
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        backdrop-filter: blur(12px);
+    }
+    h1{
+        text-align: center;
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-size: 32px;
+        color: white;
+    }
+    label{
+        display: block;
+        margin-bottom: 8px;
+        color: #dbeafe;
+        font-weight: bold;
+
+    }
+    input{
+        width: 100%;
+        margin-bottom: 24px;
+        padding: 13px 15px;
+        border: none;
+        border-radius: 10px;
+        background: rgba(255,255,255,0.95);
+        color: #1e293b;
+        outline: none;
+    }
+    input:focus{
+        box-shadow: 0 0 0 3px rgba(147,197,253,0.5);
+    }
+    input[type="date"]{
+        font-family: Arial,sans-serif;
+        font-size: 15px;
+    }
+    button {
+        width: 100%;
+        padding: 14px;
+        background: #2563eb;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s ease, transform 0.2s ease;
+
+    }
+    button:hover {
+        background: #1d4ed8;
+        transform: translateY(-2px);
+    }
+
+.weather-table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    color: white;
+}
+.weather-table th,
+.weather-table td{
+    padding: 12px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    font-size: 16px;
+}
+.weather-table th{
+    background: rgba(255,255,255,0.15);
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    padding: 16px 20px;
+}
+.weather-table tr:hover{
+    background: rgba(255,255,255,0.12);
+}
+.city-name {
+    font-size: 28px;
+    color: #dbeafe;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.weather-date{
+    font-size: 15px;
+    color: #dbeafe;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
