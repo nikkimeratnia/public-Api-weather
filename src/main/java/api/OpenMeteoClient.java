@@ -78,7 +78,7 @@ public class OpenMeteoClient implements WeatherApi {
         try{
             httpResponse = httpClient.send(httpRequest,HttpResponse.BodyHandlers.ofString());
             if (httpResponse.statusCode() != 200) {
-                throw new WeatherApiException(httpResponse.statusCode(), "Backup API returned an error");
+                throw new WeatherApiException(httpResponse.statusCode(), "Backup API returned an error: "+httpResponse.body());
             }
 
         }
